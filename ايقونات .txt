@@ -1,0 +1,64 @@
+                            ايقونات البرامج
+
+<i class="fa-brands fa-whatsapp"></i> ايقونة وتس اب
+
+<i class="fa-brands fa-tiktok"></i> تيك توك
+
+<i class="fa-brands fa-instagram"></i> انستجرام
+
+<i class="fa-solid fa-phone"></i> اتصال
+
+<i class="fa-solid fa-house"></i> شكل بيت
+
+<i class="fa-solid fa-magnifying-glass"></i>بحث
+
+<i class="fa-solid fa-gears"></i>اعدادات
+
+<i class="fa-solid fa-mobile-screen-button"></i> جوال
+
+<i class="fa-solid fa-heart"></i>❤ شكل قلب
+
+<i class="fa-brands fa-pinterest-p"></i>حرف  p
+
+<i class="fa-solid fa-dollar-sign"></i> مال
+
+<i class="fa-solid fa-calendar-days"></i> جدول
+
+<i class="fa-solid fa-book-open"></i> دفتر
+
+<i class="fa-solid fa-dumbbell"></i> شكل دمبل
+
+<i class="fa-solid fa-apple-whole"></i> شكل تفاحه
+
+<i class="fa-solid fa-eye"></i> شكل عين
+
+<i class="fa-solid fa-cart-shopping"></i>عربة تسوق
+
+<i class="fa-regular fa-credit-card"></i> كريدت كارد
+
+<i class="fa-solid fa-gift"></i> شكل هديه
+
+<i class="fa-solid fa-hand-holding-dollar"></i> شكل يد تقدم خدمه
+
+<i class="fa-solid fa-store"></i> شكل نافذه يعني سوق
+
+<i class="fa-solid fa-check"></i> علامة صح✔
+//////////////////section 6//////////////////////////
+<i class="fa-solid fa-users"></i> شكل مستخدمين
+
+<i class="fa-solid fa-user-tie"></i> شخص خبير
+
+<i class="fa-solid fa-fire"></i>شكل نار
+
+<i class="fa-solid fa-dumbbell"></i>شكل دمبل
+
+<i class="fa-brands fa-linkedin-in"></i> شكل in
+
+<i class="fa-brands fa-facebook-f"></i> شكل فيسبوك
+
+<i class="fa-solid fa-comment"></i> ايقونة رسايل
+
+
+
+
+
